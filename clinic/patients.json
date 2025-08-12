@@ -1,0 +1,110 @@
+[
+    {
+        "__type__": "Patient",
+        "phn": 38763591,
+        "name": "Mary Jane Smith",
+        "birth_date": "1990-04-25",
+        "phone": "555-123-4567",
+        "email": "mary.jane.smith@email.com",
+        "address": "1234 Oak Street, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 47382948,
+        "name": "Mary Kate Johnson",
+        "birth_date": "1985-07-14",
+        "phone": "555-987-6543",
+        "email": "mary.kate.johnson@email.com",
+        "address": "5678 Pine Avenue, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 19873645,
+        "name": "John Doe",
+        "birth_date": "1980-02-17",
+        "phone": "555-321-4321",
+        "email": "johndoe@email.com",
+        "address": "2345 Elm Road, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 75692834,
+        "name": "Jane Doe",
+        "birth_date": "1982-09-10",
+        "phone": "555-876-5432",
+        "email": "janedoe@email.com",
+        "address": "6789 Maple Street, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 56837291,
+        "name": "Samuel Adams",
+        "birth_date": "1975-12-05",
+        "phone": "555-654-3210",
+        "email": "samuel.adams@email.com",
+        "address": "1122 Oakwood Drive, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 68429175,
+        "name": "Emily Clark",
+        "birth_date": "1992-05-08",
+        "phone": "555-234-5678",
+        "email": "emily.clark@email.com",
+        "address": "4456 Birch Lane, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 49287364,
+        "name": "David Harris",
+        "birth_date": "1988-03-22",
+        "phone": "555-765-4321",
+        "email": "david.harris@email.com",
+        "address": "7890 Cedar Boulevard, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 53982764,
+        "name": "Jessica Parker",
+        "birth_date": "1994-11-13",
+        "phone": "555-987-1234",
+        "email": "jessica.parker@email.com",
+        "address": "9087 Maplewood Drive, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 89273645,
+        "name": "Michael Scott",
+        "birth_date": "1983-06-30",
+        "phone": "555-432-6789",
+        "email": "michael.scott@email.com",
+        "address": "7654 River Road, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 37491856,
+        "name": "Mary Lou Brown",
+        "birth_date": "1991-01-19",
+        "phone": "555-111-2233",
+        "email": "mary.lou.brown@email.com",
+        "address": "5467 Oak Lane, Springfield, IL 62701"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 1111111,
+        "name": "SpongeBob SquarePants",
+        "birth_date": "1986-07-14",
+        "phone": "2501112222",
+        "email": "SpongeBoB@bikini.bottom",
+        "address": "124 Conch Street"
+    },
+    {
+        "__type__": "Patient",
+        "phn": 999999,
+        "name": "Jesus Christ",
+        "birth_date": "0004-12-25",
+        "phone": "2135553432",
+        "email": "JChrist@Godmail.com",
+        "address": "123 Bethlehem Dr"
+    }
+]
